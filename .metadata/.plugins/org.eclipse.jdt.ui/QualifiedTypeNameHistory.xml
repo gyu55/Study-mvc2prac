@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="org.apache.ibatis.session.SqlSession"/>
+    <fullyQualifiedTypeName name="com.app.mybatis.config.MyBatisConfig"/>
+    <fullyQualifiedTypeName name="javax.servlet.http.HttpServlet"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductWriteController"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductWriteOkController"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductReadController"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductListController"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductUpdateController"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductUpdateOkController"/>
+    <fullyQualifiedTypeName name="java.sql.Timestamp"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="com.app.Result"/>
+    <fullyQualifiedTypeName name="java.lang.Long"/>
+    <fullyQualifiedTypeName name="java.util.Optional"/>
+    <fullyQualifiedTypeName name="com.app.product.controller.ProductDeleteOkController"/>
+    <fullyQualifiedTypeName name="com.app.vo.ProductVO"/>
+    <fullyQualifiedTypeName name="com.app.dao.ProductDAO"/>
+</qualifiedTypeNameHistroy>

@@ -1,0 +1,17 @@
+package com.app.vo;
+
+import java.sql.Timestamp;
+import java.util.Objects;
+
+public class ProductVO {
+	private Long id;
+	private String productName;
+	private Integer productPrice;
+	private String productSeller;
+	
+	public ProductVO() {;}
+
+	
+	
+	
+}

@@ -1,0 +1,27 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>상품 추가</title>
+</head>
+<body>
+	<h1>상품 추가</h1>
+	<form action="">
+		<td>
+			<span>상품명</span>
+			<input name="productName" />
+		</td>
+		<td>
+			<span>가격</span>
+			<input name="productPrice" />
+		</td>
+		<td>
+			<span>판매자</span>
+			<input name="productSeller" />
+		</td>
+	
+	</form>
+</body>
+</html>
